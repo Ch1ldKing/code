@@ -1,0 +1,14 @@
+[project]
+name = "aiexp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "easydict>=1.13",
+    "mindspore>=2.7.1",
+    "numpy>=1.26.4",
+    "pillow>=12.0.0",
+    "streamlit>=1.51.0",
+    "protobuf>=3.20.0,<3.21.0",
+]
